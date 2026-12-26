@@ -1,0 +1,10 @@
+%Variables in Rules and Jealousy Relationship
+
+admires(anita,rohan).
+admires(bikash,rohan).
+admires(chitra,deepak).
+admires(deepak,chitra).
+%General rules for jealousy
+jealous(X,Y):-
+    admires(X,Z),
+    admires(Y,Z).
