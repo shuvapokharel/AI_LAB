@@ -1,3 +1,4 @@
+#facts
 student(anita).
 student(chitra).
 
