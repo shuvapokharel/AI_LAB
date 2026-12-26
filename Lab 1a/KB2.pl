@@ -1,0 +1,12 @@
+#facts and rules
+
+happy(chitra).
+listensToMusic(anita).
+
+listensToMusic(chitra) :- 
+happy(chitra).
+
+playsGuitar(anita) :- 
+listensToMusic(anita).
+playsGuitar(chitra) :- 
+listensToMusic(chitra).
