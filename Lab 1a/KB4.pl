@@ -1,0 +1,8 @@
+%Variables and Unification
+female(anita).
+female(chitra).
+female(diya).
+admires(bikash,anita).
+admires(bikash,chitra).
+admires(rohan,diya).
+admire(anita,rohan).
