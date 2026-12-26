@@ -1,0 +1,12 @@
+#Conjuction and Disjunction
+happy(bikash).
+listensToMusic(chitra).
+%conjunction(AND)
+playsGuitar(chitra):-
+    listensToMusic(chitra),
+    happy(chitra).
+%disjunction(OR)
+playsGuitar(bikash):-
+    listensToMusic(bikash).
+playsGuitar(bikash):-
+    happy(bikash).
