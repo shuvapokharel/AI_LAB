@@ -10,3 +10,4 @@ playsGuitar(bikash):-
     listensToMusic(bikash).
 playsGuitar(bikash):-
     happy(bikash).
+    
